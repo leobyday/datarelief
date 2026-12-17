@@ -284,8 +284,8 @@
   {
     "id": "gdacs-DR-1027449",
     "name": "Drought is on going in Belize",
-    "country": "Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States",
-    "slug": "drought-is-on-going-in-belize-costa-rica-cuba-domi",
+    "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+    "slug": "drought-is-on-going-in-belize-costa-rica-dominican",
     "peopleAffected": 200000,
     "fundingGapUSD": 42000000,
     "fundingReceivedUSD": 18000000,
@@ -328,9 +328,55 @@
     "source": "GDACS (Orange alert)"
   },
   {
+    "id": "gdacs-DR-1018545",
+    "name": "Drought is on going in Brunei",
+    "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+    "slug": "drought-is-on-going-in-brunei-indonesia-cambodia-l",
+    "peopleAffected": 200000,
+    "fundingGapUSD": 42000000,
+    "fundingReceivedUSD": 18000000,
+    "urgencyScore": 55,
+    "lastUpdated": "2026-04-30",
+    "criticalNeeds": [
+      "Water",
+      "Food",
+      "Livestock feed",
+      "Medical supplies"
+    ],
+    "organizations": [
+      {
+        "slug": "ifrc",
+        "name": "Red Cross / Red Crescent",
+        "donationUrl": "https://www.ifrc.org/donate",
+        "volunteerUrl": "https://www.ifrc.org/get-involved"
+      },
+      {
+        "slug": "msf",
+        "name": "Doctors Without Borders",
+        "donationUrl": "https://www.msf.org/donate",
+        "volunteerUrl": "https://www.msf.org/work-with-us"
+      }
+    ],
+    "resources": [
+      {
+        "title": "How to help disaster survivors",
+        "url": "https://www.rescue.org/article/how-help-after-natural-disaster",
+        "source": "IRC",
+        "type": "guide"
+      },
+      {
+        "title": "GDACS event information",
+        "url": "https://www.gdacs.org/",
+        "source": "GDACS",
+        "type": "report"
+      }
+    ],
+    "source": "GDACS (Orange alert)"
+  },
+  {
     "id": "gdacs-DR-1018332",
     "name": "Drought is on going in Albania",
-    "country": "Albania, Austria, Bosnia &amp; Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+    "country": "Albania, Austria, Bosnia &amp; Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
     "slug": "drought-is-on-going-in-albania-austria-bosnia-amp-",
     "peopleAffected": 200000,
     "fundingGapUSD": 42000000,
@@ -376,8 +422,8 @@
   {
     "id": "gdacs-DR-1023877",
     "name": "Drought is on going in Aruba",
-    "country": "Aruba, Brazil, Colombia, , French Guiana, Guyana, Panama, Suriname, Venezuela",
-    "slug": "drought-is-on-going-in-aruba-brazil-colombia-frenc",
+    "country": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+    "slug": "drought-is-on-going-in-aruba-bolivia-brazil-colomb",
     "peopleAffected": 200000,
     "fundingGapUSD": 42000000,
     "fundingReceivedUSD": 18000000,
