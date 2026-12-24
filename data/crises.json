@@ -236,10 +236,10 @@
     ]
   },
   {
-    "id": "gdacs-DR-1027450",
-    "name": "Drought is on going in Democratic Republic of Congo",
-    "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
-    "slug": "drought-is-on-going-in-democratic-republic-of-cong",
+    "id": "gdacs-DR-1027449",
+    "name": "Drought is on going in Belize",
+    "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+    "slug": "drought-is-on-going-in-belize-costa-rica-dominican",
     "peopleAffected": 200000,
     "fundingGapUSD": 42000000,
     "fundingReceivedUSD": 18000000,
@@ -282,10 +282,10 @@
     "source": "GDACS (Orange alert)"
   },
   {
-    "id": "gdacs-DR-1027449",
-    "name": "Drought is on going in Belize",
-    "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
-    "slug": "drought-is-on-going-in-belize-costa-rica-dominican",
+    "id": "gdacs-DR-1027450",
+    "name": "Drought is on going in Democratic Republic of Congo",
+    "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+    "slug": "drought-is-on-going-in-democratic-republic-of-cong",
     "peopleAffected": 200000,
     "fundingGapUSD": 42000000,
     "fundingReceivedUSD": 18000000,
